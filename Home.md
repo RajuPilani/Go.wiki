@@ -1,2 +1,2 @@
-Welcome to the Go wiki!
+**hi**Welcome to the Go wiki!
 that's cool
